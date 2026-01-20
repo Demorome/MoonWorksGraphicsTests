@@ -63,6 +63,10 @@ class Program : Game
 		Examples[ExampleIndex].Start(this);
     }
 
+    protected override void Step()
+    {
+    }
+
     protected override void Update(TimeSpan delta)
     {
 		if (TestUtils.CheckButtonPressed(Inputs, TestUtils.ButtonType.Previous))
