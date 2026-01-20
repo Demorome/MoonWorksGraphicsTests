@@ -122,7 +122,11 @@ class Program : Game
 			ScreenMode.Windowed
 		);
 
-		var framePacingSettings = FramePacingSettings.CreateCapped(60, 120);
+		var framePacingSettings 
+			= FramePacingSettings.CreateLatencyOptimized(
+				60,
+				8 // I picked an arbitrary number.
+			);
 
 		var game = new Program(
 			new AppInfo("MoonsideGames", "MoonWorksGraphicsTests"),
