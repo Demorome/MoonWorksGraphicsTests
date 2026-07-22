@@ -122,10 +122,10 @@ class TexturedQuadExample : Example
 		vertexBuffer = resourceUploader.CreateBuffer(vertexData, BufferUsageFlags.Vertex);
 		indexBuffer = resourceUploader.CreateBuffer(indexData, BufferUsageFlags.Index);
 
-		textures[0] = resourceUploader.CreateTexture2DFromCompressed(RootTitleStorage, TestUtils.GetTexturePath("ravioli.png"), TextureFormat.R8G8B8A8Unorm, TextureUsageFlags.Sampler);
-		textures[1] = resourceUploader.CreateTexture2DFromCompressed(pngSpan, TextureFormat.R8G8B8A8Unorm, TextureUsageFlags.Sampler);
-		textures[2] = resourceUploader.CreateTexture2DFromCompressed(RootTitleStorage, TestUtils.GetTexturePath("ravioli.qoi"), TextureFormat.R8G8B8A8Unorm, TextureUsageFlags.Sampler);
-		textures[3] = resourceUploader.CreateTexture2DFromCompressed(qoiSpan, TextureFormat.R8G8B8A8Unorm, TextureUsageFlags.Sampler);
+		textures[0] = resourceUploader.CreateTexture2DFromCompressed(RootTitleStorage, TestUtils.GetTexturePath("ravioli.png"), TextureUsageFlags.Sampler);
+		textures[1] = resourceUploader.CreateTexture2DFromCompressed(pngSpan, TextureUsageFlags.Sampler);
+		textures[2] = resourceUploader.CreateTexture2DFromCompressed(RootTitleStorage, TestUtils.GetTexturePath("ravioli.qoi"), TextureUsageFlags.Sampler);
+		textures[3] = resourceUploader.CreateTexture2DFromCompressed(qoiSpan, TextureUsageFlags.Sampler);
 
 		resourceUploader.Upload();
 		resourceUploader.Dispose();

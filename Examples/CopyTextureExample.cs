@@ -19,7 +19,6 @@ namespace MoonWorksGraphicsTests
 			OriginalTexture = resourceUploader.CreateTexture2DFromCompressed(
 				RootTitleStorage,
 				TestUtils.GetTexturePath("ravioli.png"),
-				TextureFormat.R8G8B8A8Unorm,
 				TextureUsageFlags.Sampler
 			);
 

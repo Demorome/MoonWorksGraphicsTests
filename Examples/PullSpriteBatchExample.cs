@@ -103,7 +103,6 @@ class PullSpriteBatchExample : Example
         SpriteAtlasTexture = resourceUploader.CreateTexture2DFromCompressed(
             RootTitleStorage,
             TestUtils.GetTexturePath("ravioli_atlas.png"),
-            TextureFormat.R8G8B8A8Unorm,
             TextureUsageFlags.Sampler
         );
 
